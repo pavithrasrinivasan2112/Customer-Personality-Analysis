@@ -74,31 +74,31 @@ Where the spend comes from
 
 💡 Recommendations 
 
-Prioritise Upper-Mid customers. Run meat and fish campaigns through store and web, where most of their purchases happen. 
+  - Prioritise Upper-Mid customers. Run meat and fish campaigns through store and web, where most of their purchases happen. 
 
-Use the catalogue for High earners. It is 34% of their purchases, the highest of any group. Test premium offers. 
+  - Use the catalogue for High earners. It is 34% of their purchases, the highest of any group. Test premium offers. 
 
-Keep Low and Lower-Mid low priority. Test light web promotions (38% web share) before spending more. 
+  - Keep Low and Lower-Mid low priority. Test light web promotions (38% web share) before spending more. 
 
 ⚠️ Limitations 
 
-Channels are compared by purchase counts, not kr spent 
+ - Channels are compared by purchase counts, not kr spent 
 
-The High-income group has only 96 customers 
+ - The High-income group has only 96 customers 
 
-Correlation shows a link, not cause 
+ - Correlation shows a link, not cause 
 
 📈 Power BI Dashboard 
 
 Customer Spending & Channel Behaviour includes: 
 
-KPIs: 2,215 customers, 51.97K kr average income, 204.71 kr average meat & fish spend, 0.71 correlation 
+ - KPIs: 2,215 customers, 51.97K kr average income, 204.71 kr average meat & fish spend, 0.71 correlation 
 
-Income-group donut chart 
+ - Income-group donut chart 
 
-Income vs spend scatter plot with trend line 
+ - Income vs spend scatter plot with trend line 
 
-Purchases by channel and income group 
+ - Purchases by channel and income group 
 
 🧰 Tools 
 
