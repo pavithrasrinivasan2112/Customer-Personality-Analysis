@@ -123,6 +123,6 @@ Microsoft Word & PowerPoint: problem brief and final presentation
 │   └── Customer_Personality_Analysis_ICA.pptx 
 └── README.md
 
-Dashboard preview: ![Alt text] (https://github.com/pavithrasrinivasan2112/Customer-Personality-Analysis/blob/f1cd062286371261ed448688f3e0294090722dd7/Screenshot%20of%20customer%20personality%20analysis%20dashboard.png)
+Dashboard preview: ([](https://github.com/pavithrasrinivasan2112/Customer-Personality-Analysis/blob/10375fe02d673371af0f9e0434a75de3b62d859c/Screenshot%20of%20customer%20personality%20analysis%20dashboard.png))
 
  
