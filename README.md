@@ -1,4 +1,6 @@
 # Customer-Personality-Analysis
+Our stakeholder is an imaginary stakeholder (ICA).
+
 🛒 Customer Personality Analysis: Meat & Fish Spend at ICA 
 Who spends the most on meat and fish at ICA, and which channel reaches them? 
 
